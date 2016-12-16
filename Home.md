@@ -1,3 +1,3 @@
 Welcome to the PuttPutt wiki!
 
-[iMessage ViewController Flow](iMessageViewControllerFlow)
+[iMessage ViewController Flow](iMessage ViewController Flow)
